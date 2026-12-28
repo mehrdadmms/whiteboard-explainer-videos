@@ -1,0 +1,30 @@
+{
+  "title": "how-dns-works",
+  "size": [1920, 1080],
+  "fps": 30,
+  "bg": "#F8F8F8",
+  "gap": 0.35,
+  "vo": {
+    "B1": "vo/B1.mp3", "B2": "vo/B2.mp3", "B3": "vo/B3.mp3",
+    "B4": "vo/B4.mp3", "B5": "vo/B5.mp3", "B6": "vo/B6.mp3"
+  },
+  "scenes": [
+    { "scene_id": "S1", "transition": "cut",
+      "shots": [
+        { "img": "stills/S1a.png", "beats": ["B1"], "zoom": "none",
+          "text": "Why does a name become a number?", "text_pos": "top" }
+      ] },
+    { "scene_id": "S2", "transition": "fade",
+      "shots": [
+        { "img": "stills/S2a.png", "beats": ["B2"], "zoom": "in" },
+        { "img": "stills/S2b.png", "beats": ["B3"], "zoom": "none", "text": "DNS = the phone book" }
+      ] },
+    { "scene_id": "S3", "transition": "cut",
+      "shots": [
+        { "anim": "anim/S3a.mp4", "beats": ["B4"] },
+        { "img": "stills/S3b.png", "beats": ["B5", "B6"], "zoom": "left" }
+      ] }
+  ],
+  "music": { "file": "music/bed.mp3", "volume": 0.10 },
+  "end_card": { "text": "Thanks for watching", "seconds": 3 }
+}

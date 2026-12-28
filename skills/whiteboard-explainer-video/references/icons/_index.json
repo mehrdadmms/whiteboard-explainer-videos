@@ -1,0 +1,322 @@
+{
+ "usdc": {
+  "size": [
+   289,
+   289
+  ],
+  "bg": "black"
+ },
+ "token": {
+  "size": [
+   290,
+   289
+  ],
+  "bg": "black"
+ },
+ "flame": {
+  "size": [
+   238,
+   299
+  ],
+  "bg": "black"
+ },
+ "press": {
+  "size": [
+   282,
+   288
+  ],
+  "bg": "black"
+ },
+ "stack_green": {
+  "size": [
+   218,
+   237
+  ],
+  "bg": "black"
+ },
+ "pile_green": {
+  "size": [
+   294,
+   286
+  ],
+  "bg": "black"
+ },
+ "server": {
+  "size": [
+   245,
+   181
+  ],
+  "bg": "black"
+ },
+ "gpu": {
+  "size": [
+   240,
+   191
+  ],
+  "bg": "black"
+ },
+ "crowd": {
+  "size": [
+   291,
+   212
+  ],
+  "bg": "black"
+ },
+ "person": {
+  "size": [
+   203,
+   230
+  ],
+  "bg": "black"
+ },
+ "hand_phone": {
+  "size": [
+   214,
+   250
+  ],
+  "bg": "black"
+ },
+ "hand_coin": {
+  "size": [
+   253,
+   199
+  ],
+  "bg": "black"
+ },
+ "question": {
+  "size": [
+   170,
+   257
+  ],
+  "bg": "white"
+ },
+ "check": {
+  "size": [
+   210,
+   257
+  ],
+  "bg": "white"
+ },
+ "magnifier": {
+  "size": [
+   254,
+   254
+  ],
+  "bg": "white"
+ },
+ "hourglass": {
+  "size": [
+   190,
+   259
+  ],
+  "bg": "white"
+ },
+ "chest": {
+  "size": [
+   248,
+   192
+  ],
+  "bg": "white"
+ },
+ "calendar": {
+  "size": [
+   252,
+   255
+  ],
+  "bg": "white"
+ },
+ "warning": {
+  "size": [
+   286,
+   261
+  ],
+  "bg": "white"
+ },
+ "panel": {
+  "size": [
+   465,
+   195
+  ],
+  "bg": "white"
+ },
+ "clock": {
+  "size": [
+   288,
+   289
+  ],
+  "bg": "white"
+ },
+ "person_think": {
+  "size": [
+   193,
+   283
+  ],
+  "bg": "white"
+ },
+ "person_wave": {
+  "size": [
+   300,
+   281
+  ],
+  "bg": "white"
+ },
+ "bubble": {
+  "size": [
+   284,
+   256
+  ],
+  "bg": "white"
+ },
+ "clapper": {
+  "size": [
+   228,
+   228
+  ],
+  "bg": "black"
+ },
+ "doc_stamp": {
+  "size": [
+   182,
+   232
+  ],
+  "bg": "black"
+ },
+ "docs_stack": {
+  "size": [
+   232,
+   242
+  ],
+  "bg": "black"
+ },
+ "invoice": {
+  "size": [
+   188,
+   238
+  ],
+  "bg": "black"
+ },
+ "laptop": {
+  "size": [
+   284,
+   214
+  ],
+  "bg": "black"
+ },
+ "stack_blue": {
+  "size": [
+   122,
+   127
+  ],
+  "bg": "black"
+ },
+ "scale": {
+  "size": [
+   284,
+   268
+  ],
+  "bg": "black"
+ },
+ "clamp": {
+  "size": [
+   205,
+   285
+  ],
+  "bg": "black"
+ },
+ "timer": {
+  "size": [
+   254,
+   263
+  ],
+  "bg": "black"
+ },
+ "hacker": {
+  "size": [
+   254,
+   294
+  ],
+  "bg": "black"
+ },
+ "stack_capped": {
+  "size": [
+   215,
+   239
+  ],
+  "bg": "black"
+ },
+ "chart_flat": {
+  "size": [
+   243,
+   242
+  ],
+  "bg": "black"
+ },
+ "tub_scene": {
+  "size": [
+   962,
+   647
+  ],
+  "bg": "black",
+  "crop": [
+   207,
+   74,
+   1169,
+   721
+  ],
+  "raw": [
+   1376,
+   768
+  ]
+ },
+ "faucet_split": {
+  "size": [
+   964,
+   653
+  ],
+  "bg": "black",
+  "crop": [
+   206,
+   57,
+   1170,
+   710
+  ],
+  "raw": [
+   1376,
+   768
+  ]
+ },
+ "market_scene": {
+  "size": [
+   851,
+   578
+  ],
+  "bg": "black",
+  "crop": [
+   265,
+   91,
+   1116,
+   669
+  ],
+  "raw": [
+   1376,
+   768
+  ]
+ },
+ "crowd_push": {
+  "size": [
+   1202,
+   464
+  ],
+  "bg": "black",
+  "crop": [
+   87,
+   155,
+   1289,
+   619
+  ],
+  "raw": [
+   1376,
+   768
+  ]
+ }
+}
