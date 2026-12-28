@@ -7,3 +7,4 @@ work/
 *.mp4
 *.mp3
 *.wav
+!media/*.mp4

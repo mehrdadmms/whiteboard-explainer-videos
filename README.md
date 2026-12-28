@@ -1,5 +1,9 @@
 # Whiteboard Explainer Videos
 
+[![Whiteboard video showing how the skill works](media/whiteboard-explainer-demo.gif)](https://github.com/mehrdadmms/whiteboard-explainer-videos/blob/main/media/whiteboard-explainer-demo.mp4)
+
+**[▶ Watch the video with sound (56 seconds)](https://github.com/mehrdadmms/whiteboard-explainer-videos/blob/main/media/whiteboard-explainer-demo.mp4)**. It was made with this skill.
+
 Claude Code skills that turn a topic and some notes into a finished whiteboard explainer
 video. One big board is drawn while the voice talks, the camera pans between scenes, and
 it zooms out at the end. Works for 16:9 videos and 9:16 shorts.
